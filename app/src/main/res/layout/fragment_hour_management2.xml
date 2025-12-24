@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fadeScrollbars="true"
+            android:fitsSystemWindows="true"
+            android:scrollbarAlwaysDrawVerticalTrack="true"
+            android:scrollbarSize="5dp"
+            android:scrollbarStyle="outsideOverlay"
+            android:scrollbars="vertical"
+            android:verticalScrollbarPosition="right">
+
+            <LinearLayout
+                android:id="@+id/linear15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/linear1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.appbar.AppBarLayout
+                        android:id="@+id/appbar"
+                        android:layout_width="match_parent"
+                        android:layout_height="329dp"
+                        android:background="@color/hm_bg_color"
+                        android:fitsSystemWindows="true">
+
+                        <androidx.appcompat.widget.Toolbar
+                            android:id="@+id/toolbar"
+                            style="@style/Theme.MicahsPreachingTools.ProfileTheme"
+                            android:layout_width="match_parent"
+                            android:layout_height="?attr/actionBarSize"
+                            android:clipChildren="true"
+                            android:clipToPadding="true"
+                            android:theme="@style/Theme.MicahsPreachingTools.ProfileTheme"
+                            app:menu="@menu/profile_menu" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            app:layout_anchor="@+id/appbar"
+                            app:layout_anchorGravity="center">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/imageView3"
+                                android:layout_width="96dp"
+                                android:layout_height="96dp"
+                                android:src="@drawable/avatar_businessman"
+                                app:civ_border_color="#FFFFFF"
+                                app:civ_border_width="2dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_bias="0.498"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="0.135"
+                                app:srcCompat="@drawable/avatar_businessman" />
+
+                            <TextView
+                                android:id="@+id/nameTxt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="22dp"
+                                android:fontFamily="@font/archivo_black_"
+                                android:text="User Name"
+                                android:textColor="@color/text_color"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@+id/imageView3" />
+
+                            <TextView
+                                android:id="@+id/monthsetTxt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/quicksand_bold"
+                                android:text="For The Month Of : "
+                                android:textAlignment="center"
+                                android:textAllCaps="true"
+                                android:textColor="@color/whiteTextColor"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_bias="0.498"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@+id/nameTxt"
+                                app:layout_constraintVertical_bias="0.204" />
+
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    </com.google.android.material.appbar.AppBarLayout>
+
+                </LinearLayout>
+
+                <HorizontalScrollView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="25dp">
+
+                    <LinearLayout
+                        android:id="@+id/linear11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="10dp">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/pioneerMode"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_gravity="center"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.52"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/clearBtn"
+                            app:layout_constraintVertical_bias="0.0">
+
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/publicationValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="8dp"
+                                app:cardCornerRadius="20dp"
+                                app:cardElevation="10dp"
+                                app:layout_constraintEnd_toStartOf="@+id/invitationValueSelector"
+                                app:layout_constraintHorizontal_bias="0.0"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Publications"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="publication"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_3"
+                                app:vs_textColor="@color/text_color" />-->
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/invitationValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="20dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="20dp"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/publicationValueSelector"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Invitations"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="invitation"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_3"
+                                app:vs_textColor="@color/text_color" />-->
+
+                           <!-- <com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/returnvisitValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="8dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="30dp"
+                                app:layout_constraintEnd_toStartOf="@+id/biblestudentValueSelector"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@+id/publicationValueSelector"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Return Visits"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="returnvisit"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_3"
+                                app:vs_textColor="@color/text_color" />-->
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/biblestudentValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="20dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="20dp"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_bias="1.0"
+                                app:layout_constraintStart_toEndOf="@+id/returnvisitValueSelector"
+                                app:layout_constraintTop_toBottomOf="@+id/invitationValueSelector"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Biblestudents"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="biblestudy"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_2"
+                                app:vs_textColor="@color/text_color" />-->
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/videosValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="8dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="30dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/hoursValueSelector"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toBottomOf="@+id/returnvisitValueSelector"
+                                app:layout_constraintVertical_bias="0.0"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Videos Shown"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="videos"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_1"
+                                app:vs_textColor="@color/text_color" />-->
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/hoursValueSelector"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="20dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="20dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintHorizontal_bias="1.0"
+                                app:layout_constraintStart_toEndOf="@+id/videosValueSelector"
+                                app:layout_constraintTop_toBottomOf="@+id/biblestudentValueSelector"
+                                app:layout_constraintVertical_bias="0.0"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Hours"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="hours"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_3"
+                                app:vs_textColor="@color/text_color" />-->
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:id="@+id/publisherMode"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.486"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/publicationValueSelector2"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="20dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="8dp"
+                                android:layout_marginBottom="20dp"
+                                app:cardCornerRadius="20dp"
+                                app:cardElevation="10dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toStartOf="@+id/biblestudentValueSelector2"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintVertical_bias="1.0"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Publications"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="publication"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_3"
+                                app:vs_textColor="@color/text_color" />-->
+
+                            <!--<com.micko.micahspreachingtools.utils.ValueSelector
+                                android:id="@+id/biblestudentValueSelector2"
+                                android:layout_width="150dp"
+                                android:layout_height="100dp"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="20dp"
+                                android:layout_marginBottom="20dp"
+                                app:cardCornerRadius="15dp"
+                                app:cardElevation="20dp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/publicationValueSelector2"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:vs_backgroundColor="@color/hm_bg_color"
+                                app:vs_counterTitle="Biblestudents"
+                                app:vs_decreaseDrawable="@drawable/pencil_minus"
+                                app:vs_decreaseTint="@color/icon_color"
+                                app:vs_fileName="biblestudy"
+                                app:vs_increaseDrawable="@drawable/pencil_plus"
+                                app:vs_increaseTint="@color/icon_color"
+                                app:vs_soundPress="true"
+                                app:vs_soundType="type_2"
+                                app:vs_textColor="@color/text_color" />-->
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <TextView
+                            android:id="@+id/greetingTxt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/antic_"
+                            android:minLines="7"
+                            android:padding="10dp"
+                            android:text="Thank You Brothers and Sisters for using my app. I hope it helps you in your FIELD MINISTRY , Thank you everyone and i'm happy to know you're part of my  WORLDWIDE FAMILY."
+                            android:textAlignment="center"
+                            android:textColor="@color/blackTextColor"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </HorizontalScrollView>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/shareBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:src="@drawable/share"
+        android:text="Share "
+        app:backgroundTint="#4CAF50"
+        app:icon="@drawable/share"
+        app:layout_anchor="@id/appbar"
+        app:layout_anchorGravity="bottom|left"
+        app:useCompatPadding="true"
+        tools:text="Share " />
+
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/clearBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="30dp"
+        android:src="@drawable/delete_forever"
+        android:text="Delete"
+        app:backgroundTint="#4CAF50"
+        app:icon="@drawable/delete_forever"
+        app:layout_anchor="@id/appbar"
+        app:layout_anchorGravity="bottom|right"
+        app:useCompatPadding="true"
+        tools:text="Delete" />
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+
+

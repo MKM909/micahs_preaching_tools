@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="ValueSelector">
+        <attr name="vs_currentValue" format="integer" />
+        <attr name="vs_maxValue" format="integer" />
+        <attr name="vs_minValue" format="integer" />
+        <attr name="vs_color" format="color" />
+        <attr name="vs_textColor" format="color" />
+        <attr name="vs_backgroundDrawable" format="reference"/>
+        <attr name="vs_iconDrawable" format="reference" />
+        <attr name="vs_increaseDrawable" format="reference" />
+        <attr name="vs_decreaseDrawable" format="reference" />
+        <attr name="vs_increaseTint" format="color" />
+        <attr name="vs_decreaseTint" format="color" />
+        <attr name="vs_soundPress" format="boolean" />
+        <attr name="vs_soundType" format="enum">
+            <enum name="type_1" value="0" />
+            <enum name="type_2" value="1" />
+            <enum name="type_3" value="2" />
+        </attr>
+        <attr name="vs_counterTitle" format="string" />
+        <attr name="vs_fileName" format="string" />
+    </declare-styleable>
+    <declare-styleable name="FullscreenAttrs">
+        <attr name="fullscreenBackgroundColor" format="color" />
+        <attr name="fullscreenTextColor" format="color" />
+    </declare-styleable>
+
+</resources>

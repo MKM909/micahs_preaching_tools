@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/recyclerview_item_adapterLinearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingLeft="10dp"
+    android:paddingTop="5dp"
+    android:paddingRight="10dp">
+
+    <ImageView
+        android:id="@+id/track"
+        android:layout_width="50dp"
+        android:layout_height="10dp"
+        android:src="@drawable/profile_back_button"
+        android:layout_gravity="top|center"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/white"
+        app:cardElevation="-1dp"
+        android:layout_marginBottom="-20dp">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="35dp"
+                android:padding="10dp">
+
+                <ImageButton
+                    android:id="@+id/saveBtn"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?selectableItemBackgroundBorderless"
+                    android:src="@drawable/save"
+                    app:tint="@color/tl_bg_color"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <TextView
+                    android:id="@+id/textView12"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/quicksand_bold"
+                    android:text="Add New Task"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                    android:textColor="#673AB7"
+                    app:layout_constraintEnd_toStartOf="@+id/saveBtn"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/titleTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:nestedScrollingEnabled="true"
+                    android:nextFocusDown="@+id/taskItem"
+                    android:textColorHint="@color/tl_bg_color"
+                    app:boxStrokeColor="@color/white"
+                    app:boxStrokeErrorColor="@color/tl_bg_color"
+                    app:boxStrokeWidth="5dp"
+                    app:counterEnabled="true"
+                    app:counterMaxLength="30"
+                    app:counterOverflowTextColor="@color/tl_bg_color"
+                    app:counterTextAppearance="@style/TextAppearance.AppCompat.Body2"
+                    app:counterTextColor="@color/text_color"
+                    app:errorEnabled="true"
+                    app:errorIconTint="@color/tl_bg_color"
+                    app:errorTextColor="@color/tl_bg_color"
+                    app:helperText="Type the title of your task , maybe a single word that summarizes it"
+                    app:helperTextEnabled="true"
+                    app:helperTextTextAppearance="@style/textInputHintStyle"
+                    app:helperTextTextColor="@color/blackTextColor"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextAppearance="@style/textInputHintStyle"
+                    app:hintTextColor="@color/tl_bg_color"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/textView12">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/titleEditTxt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:allowUndo="true"
+                        android:fontFamily="@font/quicksand_medium"
+                        android:hint="TITLE (OPTIONAL)"
+                        android:includeFontPadding="true"
+                        android:inputType="text|textEmailSubject|textCapCharacters|textCapWords"
+                        android:maxLines="1"
+                        android:nestedScrollingEnabled="true"
+                        android:selectAllOnFocus="true"
+                        android:textAllCaps="true"
+                        android:textColorLink="@color/tl_bg_color" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/taskItem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:nestedScrollingEnabled="true"
+                    android:nextFocusDown="@id/firstTag"
+                    android:textColorHint="@color/tl_bg_color"
+                    app:boxStrokeColor="@color/white"
+                    app:boxStrokeErrorColor="@color/tl_bg_color"
+                    app:boxStrokeWidth="5dp"
+                    app:counterEnabled="false"
+                    app:counterMaxLength="30"
+                    app:counterOverflowTextColor="@color/tl_bg_color"
+                    app:counterTextAppearance="@style/TextAppearance.AppCompat.Body2"
+                    app:counterTextColor="@color/text_color"
+                    app:errorEnabled="true"
+                    app:errorIconTint="@color/tl_bg_color"
+                    app:errorTextColor="@color/tl_bg_color"
+                    app:helperText="Type the specific task you want to carry out"
+                    app:helperTextEnabled="true"
+                    app:helperTextTextAppearance="@style/textInputHintStyle"
+                    app:helperTextTextColor="@color/blackTextColor"
+                    app:hintAnimationEnabled="true"
+                    app:hintEnabled="true"
+                    app:hintTextAppearance="@style/textInputHintStyle"
+                    app:hintTextColor="@color/tl_bg_color"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/titleTxt">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/taskEditTxt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:allowUndo="true"
+                        android:fontFamily="@font/quicksand_medium"
+                        android:hint="TASK (COMPULSORY)"
+                        android:includeFontPadding="true"
+                        android:inputType="text|textEmailSubject|textCapWords|textMultiLine"
+                        android:maxLines="2"
+                        android:nestedScrollingEnabled="true"
+                        android:selectAllOnFocus="true"
+                        android:textColorLink="@color/tl_bg_color"
+                        android:textSize="16sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <androidx.appcompat.widget.AppCompatCheckBox
+                    android:id="@+id/isImportant"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:buttonTint="@color/tl_bg_color"
+                    android:checked="false"
+                    android:gravity="center|start"
+                    android:text="Check if this task is extremely important"
+                    android:textColor="@color/text_color"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toTopOf="@id/hiddenLayout"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/taskItem" />
+
+                <LinearLayout
+                    android:id="@+id/hiddenLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="visible"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/taskItem">
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <!--com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/tags"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:nestedScrollingEnabled="true"
+                            android:nextFocusDown="@id/firstTag"
+                            android:textColorHint="@color/tl_bg_color"
+                            app:boxStrokeColor="@color/white"
+                            app:boxStrokeErrorColor="@color/tl_bg_color"
+                            app:boxStrokeWidth="5dp"
+                            app:counterEnabled="false"
+                            app:counterMaxLength="30"
+                            app:counterOverflowTextColor="@color/tl_bg_color"
+                            app:counterTextAppearance="@style/TextAppearance.AppCompat.Body2"
+                            app:counterTextColor="@color/text_color"
+                            app:errorEnabled="true"
+                            app:errorIconTint="@color/tl_bg_color"
+                            app:errorTextColor="@color/tl_bg_color"
+                            app:helperText="Type the tags related to your task.Tags help for quick search. YOU CAN ONLY HAVE"
+                            app:helperTextEnabled="true"
+                            app:helperTextTextAppearance="@style/textInputHintStyle"
+                            app:helperTextTextColor="@color/blackTextColor"
+                            app:hintAnimationEnabled="true"
+                            app:hintEnabled="true"
+                            app:hintTextAppearance="@style/textInputHintStyle"
+                            app:hintTextColor="@color/tl_bg_color"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.0"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/tagsEditTxt"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:allowUndo="true"
+                                android:fontFamily="@font/quicksand_medium"
+                                android:hint="TAGS (COMPULSORY)"
+                                android:includeFontPadding="true"
+                                android:inputType="text|textEmailSubject|textCapWords|textMultiLine"
+                                android:maxLines="2"
+                                android:nestedScrollingEnabled="true"
+                                android:selectAllOnFocus="true"
+                                android:textColorLink="@color/tl_bg_color"
+                                android:textSize="16sp" />
+                        </com.google.android.material.textfield.TextInputLayout-->
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/tag"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:nestedScrollingEnabled="true"
+                            android:nextFocusDown="@+id/descriptionTxt"
+                            android:textColorHint="@color/tl_bg_color"
+                            app:boxStrokeColor="@color/white"
+                            app:boxStrokeErrorColor="@color/tl_bg_color"
+                            app:boxStrokeWidth="5dp"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="15"
+                            app:counterOverflowTextColor="@color/tl_bg_color"
+                            app:counterTextAppearance="@style/TextAppearance.AppCompat.Body2"
+                            app:counterTextColor="@color/text_color"
+                            app:errorEnabled="true"
+                            app:errorIconTint="@color/tl_bg_color"
+                            app:errorTextColor="@color/tl_bg_color"
+                            app:helperText="Tags help with quick search, by taping a tag in the filter you'll be able to find tasks related to the tag. IT IS COMPULSORY."
+                            app:helperTextEnabled="true"
+                            app:helperTextTextAppearance="@style/textInputHintStyle"
+                            app:helperTextTextColor="@color/blackTextColor"
+                            app:hintAnimationEnabled="true"
+                            app:hintEnabled="true"
+                            app:hintTextAppearance="@style/textInputHintStyle"
+                            app:hintTextColor="@color/tl_bg_color"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.0"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/tagEditTxt"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:allowUndo="true"
+                                android:fontFamily="@font/quicksand_medium"
+                                android:hint="TAG(COMPULSORY)"
+                                android:includeFontPadding="true"
+                                android:inputType="text|textEmailSubject|textCapCharacters|textCapWords"
+                                android:maxLines="1"
+                                android:nestedScrollingEnabled="true"
+                                android:selectAllOnFocus="true"
+                                android:textAllCaps="true"
+                                android:textColorLink="@color/tl_bg_color" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/descriptionTxt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:nestedScrollingEnabled="true"
+                            android:textColorHint="@color/tl_bg_color"
+                            app:boxStrokeColor="@color/white"
+                            app:boxStrokeErrorColor="@color/tl_bg_color"
+                            app:boxStrokeWidth="5dp"
+                            app:counterEnabled="false"
+                            app:counterMaxLength="30"
+                            app:counterOverflowTextColor="@color/tl_bg_color"
+                            app:counterTextAppearance="@style/TextAppearance.AppCompat.Body2"
+                            app:counterTextColor="@color/text_color"
+                            app:errorEnabled="true"
+                            app:errorIconTint="@color/tl_bg_color"
+                            app:errorTextColor="@color/tl_bg_color"
+                            app:helperText="Type the full description of your task for better understanding"
+                            app:helperTextEnabled="true"
+                            app:helperTextTextAppearance="@style/textInputHintStyle"
+                            app:helperTextTextColor="@color/blackTextColor"
+                            app:hintAnimationEnabled="true"
+                            app:hintEnabled="true"
+                            app:hintTextAppearance="@style/textInputHintStyle"
+                            app:hintTextColor="@color/tl_bg_color"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.0"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/tag">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/desEditTxt"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:allowUndo="true"
+                                android:fontFamily="@font/quicksand_medium"
+                                android:hint="TASK DESCRIPTION (OPTIONAL)"
+                                android:includeFontPadding="true"
+                                android:inputType="text|textLongMessage|textCapWords|textMultiLine"
+                                android:maxLines="5"
+                                android:nestedScrollingEnabled="true"
+                                android:selectAllOnFocus="true"
+                                android:textColorLink="@color/tl_bg_color" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <TextView
+                            android:id="@+id/dateTxt"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:fontFamily="@font/quicksand_medium"
+                            android:text="Date Issued : Thursday, Nov 9"
+                            android:textAppearance="@style/textInputHintStyle"
+                            android:textColor="#D8000000"
+                            android:textStyle="bold"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@+id/descriptionTxt" />
+
+
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </ScrollView>
+
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
+
+

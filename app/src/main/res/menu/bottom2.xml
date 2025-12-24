@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Home"
+        app:cnb_iconColor="@color/white"/>
+    <item
+        android:id="@+id/hourmanagement"
+        android:icon="@drawable/timer"
+        android:title="Hour"
+        app:cnb_iconColor="@color/white"/>
+    <item
+        android:id="@+id/biblestudent"
+        android:icon="@drawable/baseline_people_24"
+        android:title="Students"
+        app:cnb_iconColor="@color/white" />
+    <item
+        android:id="@+id/todolist"
+        android:icon="@drawable/baseline_checklist_24"
+        android:title="Todo"
+        app:cnb_iconColor="@color/white" />
+    <item
+        android:id="@+id/moretools"
+        android:icon="@drawable/tools"
+        android:title="Tools"
+        app:cnb_iconColor="@color/white" />
+</menu>
